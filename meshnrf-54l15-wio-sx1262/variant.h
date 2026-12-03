@@ -62,10 +62,15 @@ extern "C" {
 #define PIN_BUTTON1 45	//P1.13
 #define BUTTON_NEED_PULLUP
 
-#define USE_SH1107
-
-//#define USE_SSD1306
+#define HAS_GPS 0
+#define HAS_WIRE 1
+#define HAS_SCREEN 1
+#define I2C_NO_RESCAN
+#define USE_SSD1306
 //#define USE_SH1107_128_128
+//#define USE_SH1107
+//#define DISPLAY_FLIP_SCREEN
+//#define BICOLOR_OLED_DISPLAY
 
 // Serial1: VCOM0 of the on-board J-Link (UARTE20): TX P1.11, RX P1.12
 #define PIN_SERIAL1_RX 44	//P1.12
