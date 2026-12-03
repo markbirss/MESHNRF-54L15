@@ -60,9 +60,6 @@ cd firmware/
 pio run -e meshnrf-54l15-wio-sx1262 -t upload
 ```
 
-### 🔍 Known Issues & Technical Debugging
-* The target is not stable and is currently being investigated under the new nRF54 architecture stack.
-
 ---
 
 ## 🛠️ Development & Contribution Options
