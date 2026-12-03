@@ -1,6 +1,7 @@
 #pragma once
 
 /*
+ * Now on its own cuton DIY PCB - MESHNRF 54L15 WIO-SX1262 but the diy dev board below if you are using a Holyiot-24009 Dev Board
  * Holyiot-24009 Dev Board with an SX1262/WIO-SX1262 or WS_LR1121 - https://www.aliexpress.com/item/1005008993181489.html
  *
  * This header shadows the framework's variants/nrf54l15dk/variant.h, so it carries the core
@@ -72,7 +73,7 @@ extern "C" {
 //#define DISPLAY_FLIP_SCREEN
 //#define BICOLOR_OLED_DISPLAY
 
-// Serial1: VCOM0 of the on-board J-Link (UARTE20): TX P1.11, RX P1.12
+// Serial1: VCOM0 of the on-board J-Link (UARTE20): TX P1.11, RX P1.12 (connected to PicoProbe UART)
 #define PIN_SERIAL1_RX 44	//P1.12
 #define PIN_SERIAL1_TX 43	//P1.11
 #define SERIAL1_UARTE NRF_UARTE20
@@ -86,7 +87,7 @@ extern "C" {
 #define SERIAL2_IRQN SERIAL21_IRQn
 #define SERIAL2_IRQ_HANDLER SERIAL21_IRQHandler
 
-// SPI (SPIM00) for the ESX1262
+// SPI (SPIM00) for the Seeed Wio-SX1262
 #define SPI_INTERFACES_COUNT 1
 #define PIN_SPI_MISO 68		//P2.04
 #define PIN_SPI_MOSI 66		//P2.02
@@ -96,7 +97,7 @@ static const uint8_t MOSI = PIN_SPI_MOSI;
 static const uint8_t MISO = PIN_SPI_MISO;
 static const uint8_t SCK = PIN_SPI_SCK;
 
-// I2C (TWIM30): SDA P0.03, SCL P0.04, external 4.7k pull-ups required
+// I2C (TWIM30): SDA P0.03, SCL P0.04, external 4.7k pull-ups required which is not on this board
 #define WIRE_INTERFACES_COUNT 1
 #define PIN_WIRE_SDA 3		//P0.03
 #define PIN_WIRE_SCL 4		//P0.02
