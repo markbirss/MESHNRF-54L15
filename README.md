@@ -42,6 +42,11 @@ using SMD 1206 parts - Resistor, Caps. 3v3 LDO, Buttons, RP2040-Zero, Holyiot-24
 | **I2C Display** |  | Working |
 | Stable | ⚠️ | Some bugs have been fixed |
 
+Optional (erase your NRF54L15)
+```
+pyocd erase --mass -t nrf54l
+```
+
 ```
 # Clone target codebase repos
 git clone --recurse-submodules https://github.com/meshtastic/firmware.git
