@@ -1,4 +1,4 @@
-# MESHNRF-54L15: Meshtastic nRF54 Device (In Development)
+# MESHNRF-54L15: Meshtastic nRF54 Device
 
 > **Note:** The nRF54 architecture was only recently added to Meshtastic and is still in very early experimental development.
 
