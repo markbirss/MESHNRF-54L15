@@ -53,7 +53,7 @@ git clone --recurse-submodules https://github.com/meshtastic/firmware.git
 git clone https://github.com/markbirss/MESHNRF-54L15.git
 
 # Copy variant to firmware folder
-cp -r meshnrf-54l15-wio-sx1262 firmware/variants/nrf54l15/
+cp -r MESHNRF-54L15/meshnrf-54l15-wio-sx1262 firmware/variants/nrf54l15/
 
 # Compile and upload target firmware variant code
 cd firmware/
