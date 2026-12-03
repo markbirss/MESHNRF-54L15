@@ -47,6 +47,7 @@ Optional (erase your NRF54L15)
 pyocd erase --mass -t nrf54l
 ```
 
+Compile and flash firmware
 ```
 # Clone target codebase repos
 git clone --recurse-submodules https://github.com/meshtastic/firmware.git
